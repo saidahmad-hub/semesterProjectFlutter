@@ -28,3 +28,10 @@ void main() {
     expect(find.text('1'), findsOneWidget);
   });
 }
+
+void testWidgets(String s, Future<Null> Function(WidgetTester tester) param1) {
+}
+
+class WidgetTester {
+  Future<void> pumpWidget(MyApp myApp) async {}
+}

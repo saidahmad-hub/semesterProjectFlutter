@@ -62,3 +62,12 @@ class WelcomePage extends StatelessWidget {
     );
   }
 }
+
+class BuildContext {
+}
+
+class Widget {
+}
+
+class StatelessWidget {
+}
